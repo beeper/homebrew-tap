@@ -1,8 +1,8 @@
 class ImessageCli < Formula
   desc "Automate iMessage locally on your Mac"
   homepage "https://github.com/beeper/platform-imessage"
-  url "https://github.com/beeper/platform-imessage/releases/download/v0.26.2/imessage-cli-0.26.2-macos-universal.tar.gz"
-  sha256 "042855f13852e1cabc167238d44dd6258d064cd77c4713e2ffdd4eb97c60a43f"
+  url "https://github.com/beeper/platform-imessage/releases/download/v0.26.4/imessage-cli-0.26.4-macos-universal.tar.gz"
+  sha256 "1aed208e5384cfe192c2679d71677d5d7d8afe0f755290624ca9f3f6486e2839"
   license "MIT"
   head "https://github.com/beeper/platform-imessage.git", branch: "main"
 
