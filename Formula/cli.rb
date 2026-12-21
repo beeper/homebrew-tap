@@ -2,16 +2,16 @@ class Cli < Formula
   desc "Beeper CLI"
   homepage "https://developers.beeper.com/desktop-api/"
   license "MIT"
-  version "0.6.7"
+  version "0.6.8"
 
   on_arm do
-    url "https://github.com/beeper/cli/releases/download/v0.6.7/beeper-cli-0.6.7-macos-arm64.zip"
-    sha256 "6aa621f75cc547e381a9f34a42bd618a934834bf0ce86de45d629fba8e23b111"
+    url "https://github.com/beeper/cli/releases/download/v0.6.8/beeper-cli-0.6.8-macos-arm64.zip"
+    sha256 "6211a6f1dbdb19b6494b48f61321cfaa74900662f762e31f24f0ca327a7df0cc"
   end
 
   on_intel do
-    url "https://github.com/beeper/cli/releases/download/v0.6.7/beeper-cli-0.6.7-macos-x64.zip"
-    sha256 "f2084196e408683398d3b3fa1d57a1d0a7b3dbde65fd63588e23375ba1394224"
+    url "https://github.com/beeper/cli/releases/download/v0.6.8/beeper-cli-0.6.8-macos-x64.zip"
+    sha256 "dda2310bb911e4583c7a2d3e30135c2f942861c245bce05d69fd6afb414a2766"
   end
 
   def install
